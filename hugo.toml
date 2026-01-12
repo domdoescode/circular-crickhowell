@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://domdoescode.github.io/circular-crickhowell/'
 languageCode = 'en-gb'
 title = 'Circular Crickhowell'
 theme = 'hugo-bearblog'
